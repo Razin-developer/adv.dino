@@ -1,0 +1,56 @@
+{
+  "runs": [
+    {
+      "model_name": "dino_dqn",
+      "total_timesteps": 60,
+      "best_reward": 0.0,
+      "average_reward": 0.0,
+      "best_score": 0,
+      "training_start_timestamp": "2026-06-02T00:40:29+05:30",
+      "training_end_timestamp": "2026-06-02T00:40:30+05:30",
+      "model_path": "C:\\Users\\razin\\Desktop\\Products\\adv.dino\\adv-dino\\models\\dino_dqn.zip",
+      "episodes_logged": 0,
+      "export_path": "C:\\Users\\razin\\Desktop\\Products\\adv.dino\\adv-dino\\exports\\dino_dqn_2026-06-02T00-40-30+05-30.zip"
+    },
+    {
+      "model_name": "dino_dqn",
+      "total_timesteps": 200000,
+      "best_reward": 572.8,
+      "average_reward": -27.776966292134826,
+      "best_score": 659,
+      "training_start_timestamp": "2026-06-03T21:37:47+05:30",
+      "training_end_timestamp": "2026-06-03T21:42:58+05:30",
+      "model_path": "C:\\Users\\razin\\Desktop\\Products\\adv.dino\\adv-dino\\models\\dino_dqn.zip",
+      "episodes_logged": 356,
+      "export_path": "C:\\Users\\razin\\Desktop\\Products\\adv.dino\\adv-dino\\exports\\dino_dqn_2026-06-03T21-42-58+05-30.zip"
+    },
+    {
+      "model_name": "gpu_smoke",
+      "requested_timesteps": 2000,
+      "total_timesteps": 2000,
+      "best_reward": -59.1,
+      "average_reward": -88.58,
+      "best_score": 61,
+      "training_start_timestamp": "2026-06-03T22:14:28+05:30",
+      "training_end_timestamp": "2026-06-03T22:14:36+05:30",
+      "model_path": "C:\\Users\\razin\\Desktop\\Products\\adv.dino\\adv-dino\\models\\gpu_smoke.zip",
+      "episodes_logged": 5,
+      "export_path": "C:\\Users\\razin\\Desktop\\Products\\adv.dino\\adv-dino\\exports\\gpu_smoke_2026-06-03T22-14-36+05-30.zip",
+      "device": "cuda"
+    },
+    {
+      "model_name": "dino_dqn",
+      "requested_timesteps": 2000000,
+      "total_timesteps": 1485345,
+      "best_reward": 1040.0,
+      "average_reward": 11.919435569755082,
+      "best_score": 1063,
+      "training_start_timestamp": "2026-06-03T22:34:02+05:30",
+      "training_end_timestamp": "2026-06-03T23:34:02+05:30",
+      "model_path": "C:\\Users\\razin\\Desktop\\Products\\adv.dino\\adv-dino\\models\\dino_dqn.zip",
+      "episodes_logged": 1878,
+      "export_path": "C:\\Users\\razin\\Desktop\\Products\\adv.dino\\adv-dino\\exports\\dino_dqn_2026-06-03T23-34-02+05-30.zip",
+      "device": "cuda"
+    }
+  ]
+}

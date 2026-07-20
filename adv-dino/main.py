@@ -1,7 +1,7 @@
-"""Entry point for the Adv Dino game."""
+"""Backward-compatible entry point for manual human play."""
 
-from game import DinoGame
+from play_human import main
 
 
 if __name__ == "__main__":
-    DinoGame().run()
+    main()

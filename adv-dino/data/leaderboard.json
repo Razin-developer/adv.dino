@@ -1,0 +1,30 @@
+[
+  {
+    "mode": "human",
+    "score": 977,
+    "timestamp": "2026-06-02T00:34:33+05:30",
+    "model_name": null,
+    "episode_number": 2
+  },
+  {
+    "mode": "ai",
+    "score": 44,
+    "timestamp": "2026-06-03T21:27:18+05:30",
+    "model_name": "soak_fix2",
+    "episode_number": 2
+  },
+  {
+    "mode": "ai",
+    "score": 44,
+    "timestamp": "2026-06-03T21:27:24+05:30",
+    "model_name": "soak_fix2",
+    "episode_number": 3
+  },
+  {
+    "mode": "ai",
+    "score": 475,
+    "timestamp": "2026-06-03T23:35:12+05:30",
+    "model_name": "dino_dqn",
+    "episode_number": 2
+  }
+]
